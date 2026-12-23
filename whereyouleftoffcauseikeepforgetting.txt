@@ -1,0 +1,21 @@
+TODO:
+        --steps 5 and 6 plish and feel and redraw of emmas heavy aswell as menu animation.../sprite + audio + bubble text
+        -redraw emma heavy
+        -make the other specials
+        -make vicroty sequences or just audios + bubble text and sprites liek uk flag and food for hugo
+
+        -capture audio(raph)
+        -play test and change values(raph)
+
+
+
+INFO_FOR_TASKS
+--For Preview sprite draw each, add to path, look for comments of code in roster.cpp(loading and unloading), roster.hpp(vars of path and texture2cd) and in menu.cpp ned to load and draw that texture
+--for recording suff on the plane you need to convert .m4as to .wav using : afconvert -f WAVE -d LEI16@44100 input.m4a assets/audio/cenaSpecial.wav or for f in ~/Desktop/*.m4a; do afconvert -f WAVE -d LEI16@44100 "$f" "${f%.m4a}.wav"; done
+
+LEFT_OFF
+--did the audio just need to fill with raphs things
+--need to playtest and balance
+--polish desciptions and sprites
+
+--poliahing cenas light and heavy done && hugo and maybe giagaia

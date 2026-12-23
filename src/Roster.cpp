@@ -76,7 +76,7 @@ std::vector<FighterProfile> BuildCharacterRoster() {
 
     // 4.russie fish slap == poison/hex
     roster.push_back({
-        "Russie",
+        "Nkoma Russie",
         "Laka Oan",
         "About: A very serious fisherman that enjoys showing off his best catch of the day as a 50kg poisson progned bassball bat.",
         "Passive: Can buff himself",
@@ -100,7 +100,7 @@ std::vector<FighterProfile> BuildCharacterRoster() {
     roster.push_back({
         "Emma",
         "Mage Type",
-        "About: Dont let the pretty orange dress i drew fool you( i mean look at that, disney needs to hire me), Emma takes a bit of time to get used to but once you get to know her style she is dangerous on the battle feild",
+        "About: I mean look at that sprite, disney needs to hire me, Emma takes me for nice Yo Chi so she gets nice sprite. Um ya shes def the most op prbly cause of the long tiger nails and stuff im kinda getting lazy with the desciptions its like 00:00 or at least feels like it",
         "Passive: got the best sprite",
         "Light [F/J]: Jab (10 DMG)",
         "Heavy [G/K]: Upper Cut (25 DMG)",

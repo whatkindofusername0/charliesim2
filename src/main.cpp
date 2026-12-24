@@ -13,7 +13,7 @@ enum class AppScreen {
 int main() {
     const int screenHeight = 720;
     const int screenWidth = 1080;
-    InitWindow(screenWidth, screenHeight, "Game");
+    InitWindow(screenWidth, screenHeight, "Travlos cpp");
     InitAudioDevice();
     Font gameFont = LoadGameFontWithGreek("assets/fonts/Roboto-VariableFont_wdth,wght.ttf", 32);
 

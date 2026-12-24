@@ -76,7 +76,7 @@ namespace {
         int infoX = x + 138;
         DrawTextLine(font, profile.name.c_str(), infoX, y + 8, 30, RAYWHITE);
         DrawWrappedText(font, profile.title.c_str(), infoX, y + 44, innerW - 138, 17, LIGHTGRAY);
-        DrawTextLine(font, isReady ? "STATUS: READY!" : "STATUS: SELECTING...", infoX, y + 90, 17, isReady ? GREEN : YELLOW);
+        DrawTextLine(font, isReady ? "STATUS: READY" : "STATUS: SELECTING...", infoX, y + 90, 17, isReady ? GREEN : YELLOW);
 
         const char* statLine = TextFormat("HP: %d   |   SPD: %.0f   |   JMP: %.0f", profile.maxHealth, profile.baseMoveSpeed, profile.jumpSpeed);
         DrawTextLine(font, statLine, infoX, y + 104, 16, SKYBLUE);
@@ -166,7 +166,7 @@ bool CharacterSelectMenu::Update(const std::vector<FighterProfile>& roster) {
 void CharacterSelectMenu::Draw(const std::vector<FighterProfile>& roster, int screenWidth, int screenHeight) const {
     if (roster.empty()) return;
 
-    const char* title = "SELECT YOUR FIGHTER";
+    const char* title = "Travlos Sim v1.0";
     int titleSize = 40;
     int titleX = (screenWidth - (int)MeasureTextWidth(font, title, titleSize)) / 2;
     DrawTextLine(font, title, titleX, 24, titleSize, RAYWHITE);
@@ -209,12 +209,12 @@ void CharacterSelectMenu::Draw(const std::vector<FighterProfile>& roster, int sc
 
     // Bottom prompt
     if (p1Ready && p2Ready) {
-        const char* startPrompt = "BOTH READY! PRESS [SPACE] OR [ENTER] TO FIGHT!";
+        const char* startPrompt = "Oans are ready, press space or enter to begin...";
         int pSize = 26;
         int pX = (screenWidth - (int)MeasureTextWidth(font, startPrompt, pSize)) / 2;
         DrawTextLine(font, startPrompt, pX, screenHeight - 55, pSize, GREEN);
     } else {
-        const char* waitPrompt = "Both players must lock in their fighter to begin";
+        const char* waitPrompt = "Credits: Xander, Raph and Alex stevenson .... Merry Chrismass :)";
         int wSize = 20;
         int wX = (screenWidth - (int)MeasureTextWidth(font, waitPrompt, wSize)) / 2;
         DrawTextLine(font, waitPrompt, wX, screenHeight - 50, wSize, LIGHTGRAY);

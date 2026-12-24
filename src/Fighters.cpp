@@ -57,9 +57,9 @@ CenaFighter::CenaFighter() {
     heavyConfig.hitBoxOffset = {5.0f, 25.0f};
 
     specialConfig.attackDamage = 40;
-    specialConfig.totalFrames = 50;
+    specialConfig.totalFrames = 100;
     specialConfig.attackFramesStart = 10;
-    specialConfig.attackFramesEnd = 30;
+    specialConfig.attackFramesEnd = 60;
     specialConfig.hitboxDimentions = {35.0f, 35.0f};
     specialConfig.hitBoxOffset  = {10.0f, 15.0f};
 
@@ -96,13 +96,13 @@ HugoFighter::HugoFighter() {
 
     specialConfig.attackType = AttackType::SPECIAL;
     specialConfig.attackDamage = 70;
-    specialConfig.totalFrames = 80;
+    specialConfig.totalFrames = 100;
     specialConfig.attackFramesStart = 12;
     specialConfig.attackFramesEnd = 30;
     specialConfig.knockbackSpeed = 650.0f;
     specialConfig.hitstopFrames = 10;
     specialConfig.shakeMagnitude = 12.0f;
-    specialConfig.hitboxDimentions = {35.0f, 25.0f};
+    specialConfig.hitboxDimentions = {50.0f, 35.0f};
     specialConfig.hitBoxOffset = {-10.0f, 10.0f};
 
     ConfigureStandardClips(*this, 20, 7, 8, 6, 3, 60, 20);
@@ -119,7 +119,7 @@ void HugoFighter::PerformSpecialAttack(
         return;
     }
 
-    const float dashSpeed = 950.0f;
+    const float dashSpeed = 700.0f;
     if (currentFrame >= specialConfig.attackFramesStart &&
         currentFrame <= specialConfig.attackFramesEnd) {
         vel.x = static_cast<float>(side) * dashSpeed;

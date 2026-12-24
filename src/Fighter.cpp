@@ -65,6 +65,10 @@ void Fighter::ResetForRound(Vector2 startPos, int startSide) {
     popupText = nullptr;
     popupFrames = 0;
 
+    poisonTimer = 0.0f;
+    poisonTickAccum = 0.0f;
+    poisonDps = 0;
+
     animTick = 0;
     health = maxHealth;
 }
@@ -244,6 +248,21 @@ void Fighter::Update(float dt, float floorY, float stageLeft, float stageRight, 
         ApplyPhysicsAndBounds(dt, floorY, stageLeft, stageRight, true);
         return;
     }
+
+    if (poisonTimer > 0.0f) {
+        poisonTimer -= dt;
+        poisonTickAccum += dt;
+
+        if (poisonTickAccum >= 1.0f) {
+            poisonTickAccum -= 1.0f;
+            health = std::max(0, health - poisonDps);
+            if (health <= 0) {
+                isDead = true;
+                return;
+            }
+        }
+    }
+
 
     //yes everything counts down exept anim frames confusing but im the onoy one here so
     // 1. Freeze fighter during hitstop frames

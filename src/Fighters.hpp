@@ -2,7 +2,6 @@
 
 #include "Fighter.hpp"
 
-// Helper to apply your exact row/column layout once moveSheet & attackSheet are set
 void ConfigureStandardClips(Fighter& fighter,
                             int idleTicks = 20,
                             int walkTicks = 7,

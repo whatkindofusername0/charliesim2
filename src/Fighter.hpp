@@ -90,6 +90,11 @@ public:
     bool victoryDone = false;
     bool DebugHitBoxActive = true;
 
+    //poisdon
+    float poisonTimer = 0.0f;
+    float poisonTickAccum = 0.0f;
+    int poisonDps = 0;
+
     Fighter* opponetRefrence = nullptr;
 
     // Attack, stun & input buffer timers

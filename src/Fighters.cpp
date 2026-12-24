@@ -210,7 +210,7 @@ RussieFighter::RussieFighter() {
 
 
     specialConfig.attackType = AttackType::SPECIAL;
-    specialConfig.attackDamage = 40;
+    specialConfig.attackDamage = 10;
     specialConfig.totalFrames = 28;
     specialConfig.attackFramesStart = 10;
     specialConfig.attackFramesEnd = 18;
@@ -229,16 +229,13 @@ void RussieFighter::ResetForRound(Vector2 startPos, int startSide) {
 void RussieFighter::OnSpecialHit(int damageDealt) {
     (void)damageDealt;
 
-    // Self buff: +10 bonus damage
-    if (!fishSlapBuffApplied) {
-        bonusDamage += 10;
-        fishSlapBuffApplied = true;
-    }
-
-    // Foe debuffs: -10% speed and -10% damage
     if (opponetRefrence != nullptr) {
         opponetRefrence->moveSpeed *= 0.90f;
         opponetRefrence->damageMultiplier *= 0.90f;
+
+        opponetRefrence->poisonDps = 4;
+        opponetRefrence->poisonTimer = 10.0f;
+        opponetRefrence->poisonTickAccum = 0.0f;
     }
 }
 
